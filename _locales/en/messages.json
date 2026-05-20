@@ -1,0 +1,18 @@
+{
+  "extName": { "message": "Messenger Chat Saver" },
+  "extDesc": { "message": "Save Messenger chat history simply and securely." },
+  "btnStart": { "message": "START COLLECTING" },
+  "statusInitial": { "message": "Open the chat you want to save,<br>then press the button above." },
+  "statusError": { "message": "❌ Error: Please refresh Messenger and try again." },
+  "statusPreparing": { "message": "🚀 Preparing..." },
+  "statusNotMessenger": { "message": "⚠️ Please open Messenger<br>to start." },
+  "openMessengerLink": { "message": "Open Messenger Now" },
+  "overlayTitle": { "message": "📩 Messenger Saver" },
+  "overlayCountDesc": { "message": "Messages saved" },
+  "btnAutoScroll": { "message": "AUTO SCROLL" },
+  "btnStopScroll": { "message": "STOP SCROLL" },
+  "btnDownload": { "message": "DOWNLOAD FILE" },
+  "btnClose": { "message": "Close App" },
+  "statusScrolling": { "message": "Auto-scrolling up..." },
+  "statusStopped": { "message": "Stopped." }
+}

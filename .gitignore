@@ -1,0 +1,7 @@
+# Messenger Chat Saver - Git Ignore
+*.txt
+*.log
+.DS_Store
+Thumbs.db
+.gemini/
+.env

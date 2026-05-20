@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body { 
+      width: 280px; 
+      padding: 20px; 
+      font-family: 'Nunito', sans-serif; 
+      background: #ffffff; 
+      color: #333333; 
+      margin: 0;
+    }
+    .lang-switcher { 
+      display: flex; 
+      justify-content: flex-end; 
+      align-items: center; 
+      gap: 10px; 
+      font-size: 12px; 
+      margin-bottom: 15px; 
+      color: #999; 
+    }
+    .lang-btn { 
+      cursor: pointer; 
+      padding: 3px 8px; 
+      border-radius: 20px; 
+      background: #f0f2f5;
+      transition: 0.3s; 
+    }
+    .lang-btn.active { 
+      background: #0084ff;
+      color: white;
+      font-weight: 800; 
+    }
+    .lang-btn:hover:not(.active) { background: #e4e6eb; color: #333; }
+    
+    .container { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .icon-box {
+      width: 60px;
+      height: 60px;
+      background: #e7f3ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 15px;
+    }
+    .icon { font-size: 30px; }
+    h2 { 
+      font-size: 22px; 
+      margin: 0 0 10px 0; 
+      color: #050505; 
+      font-weight: 800; 
+    }
+    .btn { 
+      background: #0084ff; 
+      color: white; 
+      border: none;
+      padding: 15px; 
+      width: 100%; 
+      border-radius: 25px; 
+      cursor: pointer; 
+      font-weight: 700; 
+      font-size: 15px; 
+      transition: all 0.3s ease; 
+      box-shadow: 0 4px 12px rgba(0, 132, 255, 0.15);
+    }
+    .btn:hover { 
+      background: #0073e6; 
+      transform: translateY(-2px); 
+      box-shadow: 0 6px 16px rgba(0, 132, 255, 0.25);
+    }
+    .status { 
+      font-size: 14px; 
+      color: #65676b; 
+      margin-top: 20px; 
+      line-height: 1.6; 
+      font-weight: 400; 
+      min-height: 45px;
+    }
+    #msg-link { 
+      display: none; 
+      margin-top: 12px; 
+      color: #0084ff; 
+      text-decoration: none; 
+      font-weight: 700; 
+      padding: 5px 15px;
+      background: #f0f2f5;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+    #msg-link:hover { background: #e4e6eb; }
+    .footer { 
+      margin-top: 30px; 
+      font-size: 11px; 
+      color: #bcc0c4; 
+      letter-spacing: 0.3px; 
+    }
+  </style>
+</head>
+<body>
+  <div class="lang-switcher">
+    <span>🌐</span>
+    <span id="lang-vi" class="lang-btn" data-lang="vi">VI</span>
+    <span id="lang-en" class="lang-btn" data-lang="en">EN</span>
+  </div>
+  <div class="container">
+    <div class="icon-box">
+        <span class="icon">📩</span>
+    </div>
+    <h2 id="title"></h2>
+    <button id="start-btn" class="btn"></button>
+    <div id="status" class="status"></div>
+    <a href="https://www.facebook.com/messages" target="_blank" id="msg-link"></a>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

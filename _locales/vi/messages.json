@@ -1,0 +1,18 @@
+{
+  "extName": { "message": "Messenger Chat Saver" },
+  "extDesc": { "message": "Lưu lịch sử tin nhắn Messenger một cách đơn giản và an toàn." },
+  "btnStart": { "message": "BẮT ĐẦU THU THẬP" },
+  "statusInitial": { "message": "Mở cuộc trò chuyện bạn muốn lưu,<br>sau đó nhấn nút ở trên." },
+  "statusError": { "message": "❌ Lỗi: Hãy F5 trang Messenger và thử lại." },
+  "statusPreparing": { "message": "🚀 Đang chuẩn bị..." },
+  "statusNotMessenger": { "message": "⚠️ Vui lòng mở trang Messenger<br>để bắt đầu." },
+  "openMessengerLink": { "message": "Truy cập Messenger ngay" },
+  "overlayTitle": { "message": "📩 Messenger Saver" },
+  "overlayCountDesc": { "message": "Tin nhắn đã sao lưu" },
+  "btnAutoScroll": { "message": "TỰ CUỘN" },
+  "btnStopScroll": { "message": "DỪNG CUỘN" },
+  "btnDownload": { "message": "TẢI FILE" },
+  "btnClose": { "message": "Đóng ứng dụng" },
+  "statusScrolling": { "message": "Đang tự động cuộn lên..." },
+  "statusStopped": { "message": "Đã dừng." }
+}
