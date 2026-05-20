@@ -31,5 +31,3 @@ A lightweight browser extension to export and back up your Messenger chat histor
 
 This tool is for personal backup purposes only. Please respect the privacy of your contacts and adhere to Facebook's Terms of Service.
 
----
-*Created with Gemini CLI.*
