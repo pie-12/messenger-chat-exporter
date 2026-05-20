@@ -13,10 +13,11 @@ A lightweight browser extension to export and back up your Messenger chat histor
 
 ## Installation
 
-1. Download or clone this repository.
-2. Open Chrome and navigate to `chrome://extensions/`.
-3. Enable **Developer mode** in the top right corner.
-4. Click **Load unpacked** and select the source folder of this extension.
+1. Click the green **Code** button at the top right of this page.
+2. Select **Download ZIP** and extract the file to your computer.
+3. Open Google Chrome and navigate to `chrome://extensions/`.
+4. Enable **Developer mode** in the top right corner.
+5. Click **Load unpacked** and select the extracted folder.
 
 ## Usage
 
